@@ -505,6 +505,16 @@ api = "0.8"
     patches = 2
 
   [[metadata.dependency-constraints]]
+    constraint = "2.4.*"
+    id = "poetry"
+    patches = 2
+
+  [[metadata.dependency-constraints]]
+    constraint = "2.5.*"
+    id = "poetry"
+    patches = 2
+
+  [[metadata.dependency-constraints]]
     constraint = "*"
     id = "uv"
     patches = 2
