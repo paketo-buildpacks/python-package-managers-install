@@ -25,11 +25,11 @@ import (
 
 	"github.com/Masterminds/semver/v3"
 	"github.com/google/go-github/v81/github"
-	"github.com/joshuatcasey/libdependency/buildpack_config"
-	"github.com/joshuatcasey/libdependency/retrieve"
-	"github.com/joshuatcasey/libdependency/upstream"
-	"github.com/joshuatcasey/libdependency/versionology"
 	"github.com/nfx/go-htmltable"
+	"github.com/paketo-buildpacks/libdependency/buildpack_config"
+	"github.com/paketo-buildpacks/libdependency/retrieve"
+	"github.com/paketo-buildpacks/libdependency/upstream"
+	"github.com/paketo-buildpacks/libdependency/versionology"
 	"github.com/paketo-buildpacks/packit/v2/cargo"
 	"github.com/paketo-buildpacks/packit/v2/fs"
 )
@@ -151,10 +151,7 @@ func generatePipenvMetadata(versionFetcher versionology.VersionFetcher) ([]versi
 		Version:        version,
 	}
 
-	return []versionology.Dependency{{
-		ConfigMetadataDependency: configMetadataDependency,
-		SemverVersion:            versionFetcher.Version(),
-	}}, nil
+	return versionology.NewDependencyArray(configMetadataDependency, "")
 }
 
 func generatePoetryMetadata(versionFetcher versionology.VersionFetcher) ([]versionology.Dependency, error) {
@@ -178,10 +175,7 @@ func generatePoetryMetadata(versionFetcher versionology.VersionFetcher) ([]versi
 		Version:        version,
 	}
 
-	return []versionology.Dependency{{
-		ConfigMetadataDependency: configMetadataDependency,
-		SemverVersion:            versionFetcher.Version(),
-	}}, nil
+	return versionology.NewDependencyArray(configMetadataDependency, "")
 }
 
 type MinicondaRelease struct {
@@ -348,10 +342,7 @@ func generateMinicondaMetadata(versionFetcher versionology.VersionFetcher) ([]ve
 		Version:        version,
 	}
 
-	return []versionology.Dependency{{
-		ConfigMetadataDependency: configMetadataDependency,
-		SemverVersion:            versionFetcher.Version(),
-	}}, nil
+	return versionology.NewDependencyArray(configMetadataDependency, "")
 }
 
 type GitHubRelease struct {
@@ -451,10 +442,7 @@ func generateUvMetadata(versionFetcher versionology.VersionFetcher) ([]versionol
 		Version:        version,
 	}
 
-	return []versionology.Dependency{{
-		ConfigMetadataDependency: configMetadataDependency,
-		SemverVersion:            versionFetcher.Version(),
-	}}, nil
+	return versionology.NewDependencyArray(configMetadataDependency, "")
 }
 
 func getAllPixiVersions() (versionology.VersionFetcherArray, error) {
@@ -488,10 +476,7 @@ func generatePixiMetadata(versionFetcher versionology.VersionFetcher) ([]version
 		Version:        version,
 	}
 
-	return []versionology.Dependency{{
-		ConfigMetadataDependency: configMetadataDependency,
-		SemverVersion:            versionFetcher.Version(),
-	}}, nil
+	return versionology.NewDependencyArray(configMetadataDependency, "")
 }
 
 // Taken from libdependency.retrieve.retrieval
