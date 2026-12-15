@@ -158,19 +158,6 @@ api = "0.8"
     version = "26.3.1"
 
   [[metadata.dependencies]]
-    checksum = "sha256:055a826e9d9e304028b9045300c9bb17dc95d344605eed2c0193b3ac15d26f0d"
-    cpe = "cpe:2.3:a:python-pipenv:pipenv:2026.12.6:*:*:*:*:python:*:*"
-    id = "pipenv"
-    licenses = ["JSON", "MIT", "MIT-0", "MIT-advertising", "MIT-feh"]
-    name = "Pipenv"
-    purl = "pkg:generic/pipenv@2026.12.6?checksum=055a826e9d9e304028b9045300c9bb17dc95d344605eed2c0193b3ac15d26f0d&download_url=https://files.pythonhosted.org/packages/6e/90/0f5f8e84a4ee4d238bce5060a49e968be3176a8a43d0a89f880dee08bc8d/pipenv-2026.12.6.tar.gz"
-    source = "https://files.pythonhosted.org/packages/6e/90/0f5f8e84a4ee4d238bce5060a49e968be3176a8a43d0a89f880dee08bc8d/pipenv-2026.12.6.tar.gz"
-    source-checksum = "sha256:055a826e9d9e304028b9045300c9bb17dc95d344605eed2c0193b3ac15d26f0d"
-    stacks = ["*"]
-    uri = "https://files.pythonhosted.org/packages/6e/90/0f5f8e84a4ee4d238bce5060a49e968be3176a8a43d0a89f880dee08bc8d/pipenv-2026.12.6.tar.gz"
-    version = "2026.12.6"
-
-  [[metadata.dependencies]]
     checksum = "sha256:690999e7e784404d9a6f0a4213588e81aaeac208c8d0e35d839a8cf060557f91"
     cpe = "cpe:2.3:a:python-pipenv:pipenv:2026.13.0:*:*:*:*:python:*:*"
     id = "pipenv"
@@ -182,6 +169,19 @@ api = "0.8"
     stacks = ["*"]
     uri = "https://files.pythonhosted.org/packages/48/30/b26ce5a15054f3e0b04313cb1e989fc1bc63ef093d19ac93e797311e7c6a/pipenv-2026.13.0.tar.gz"
     version = "2026.13.0"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:77d20c5c6510b5ce8feaa66bf6a30b3322ffe9bbdba20c1f958d5003e3f2dafb"
+    cpe = "cpe:2.3:a:python-pipenv:pipenv:2026.13.1:*:*:*:*:python:*:*"
+    id = "pipenv"
+    licenses = ["JSON", "MIT", "MIT-0", "MIT-advertising", "MIT-feh"]
+    name = "Pipenv"
+    purl = "pkg:generic/pipenv@2026.13.1?checksum=77d20c5c6510b5ce8feaa66bf6a30b3322ffe9bbdba20c1f958d5003e3f2dafb&download_url=https://files.pythonhosted.org/packages/b9/58/0706242e2bb68921224211adda7523dc64718ea429aec2f6ee3936f2d369/pipenv-2026.13.1.tar.gz"
+    source = "https://files.pythonhosted.org/packages/b9/58/0706242e2bb68921224211adda7523dc64718ea429aec2f6ee3936f2d369/pipenv-2026.13.1.tar.gz"
+    source-checksum = "sha256:77d20c5c6510b5ce8feaa66bf6a30b3322ffe9bbdba20c1f958d5003e3f2dafb"
+    stacks = ["*"]
+    uri = "https://files.pythonhosted.org/packages/b9/58/0706242e2bb68921224211adda7523dc64718ea429aec2f6ee3936f2d369/pipenv-2026.13.1.tar.gz"
+    version = "2026.13.1"
 
   [[metadata.dependencies]]
     checksum = "sha256:796e2866f35cb57af36280a890f5a5b3f9ef1a2dcf780b945b02be2e82895391"
@@ -453,36 +453,6 @@ api = "0.8"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:e3c34f16cb634d5f20ffd4aa60a2844b3cacbdb16b0566c2dfe1d89619f13cab"
-    cpe = "cpe:2.3:a:pixi:pixi:0.85.0:*:*:*:*:python:*:*"
-    id = "pixi"
-    licenses = ["BSD-3-Clause"]
-    name = "pixi"
-    os = "linux"
-    purl = "pkg:generic/pixi@0.85.0?checksum=sha256:18d0d1f90814769b5ed78314d00e4986a058524ca402e1694afb0a00a07f83c2&download_url=https://github.com/prefix-dev/pixi/releases/download/v0.85.0/source.tar.gz"
-    source = "https://github.com/prefix-dev/pixi/releases/download/v0.85.0/source.tar.gz"
-    source-checksum = "sha256:18d0d1f90814769b5ed78314d00e4986a058524ca402e1694afb0a00a07f83c2"
-    stacks = ["*"]
-    uri = "https://github.com/prefix-dev/pixi/releases/download/v0.85.0/pixi-x86_64-unknown-linux-musl.tar.gz"
-    version = "0.85.0"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:053b714663e5721d1362290279d66df98d3389f07cc4bb2782a9afa5a94d7ab3"
-    cpe = "cpe:2.3:a:pixi:pixi:0.85.0:*:*:*:*:python:*:*"
-    id = "pixi"
-    licenses = ["BSD-3-Clause"]
-    name = "pixi"
-    os = "linux"
-    purl = "pkg:generic/pixi@0.85.0?checksum=sha256:18d0d1f90814769b5ed78314d00e4986a058524ca402e1694afb0a00a07f83c2&download_url=https://github.com/prefix-dev/pixi/releases/download/v0.85.0/source.tar.gz"
-    source = "https://github.com/prefix-dev/pixi/releases/download/v0.85.0/source.tar.gz"
-    source-checksum = "sha256:18d0d1f90814769b5ed78314d00e4986a058524ca402e1694afb0a00a07f83c2"
-    stacks = ["*"]
-    uri = "https://github.com/prefix-dev/pixi/releases/download/v0.85.0/pixi-aarch64-unknown-linux-musl.tar.gz"
-    version = "0.85.0"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:2cc953162d7e5d2023d2063743c7c7a1a1f3230d603e25203943246309803479"
     cpe = "cpe:2.3:a:pixi:pixi:0.86.0:*:*:*:*:python:*:*"
     id = "pixi"
@@ -510,6 +480,36 @@ api = "0.8"
     stacks = ["*"]
     uri = "https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-unknown-linux-musl.tar.gz"
     version = "0.86.0"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:d30d089b12d00802d01cb5c87a5a74b2259feee045b4fef75956249910c08f34"
+    cpe = "cpe:2.3:a:pixi:pixi:0.87.0:*:*:*:*:python:*:*"
+    id = "pixi"
+    licenses = ["BSD-3-Clause"]
+    name = "pixi"
+    os = "linux"
+    purl = "pkg:generic/pixi@0.87.0?checksum=sha256:41ee30d0d68a62449ff8c9fd1ad5eb6416b1c48f64663c01d0783eba3c96ef00&download_url=https://github.com/prefix-dev/pixi/releases/download/v0.87.0/source.tar.gz"
+    source = "https://github.com/prefix-dev/pixi/releases/download/v0.87.0/source.tar.gz"
+    source-checksum = "sha256:41ee30d0d68a62449ff8c9fd1ad5eb6416b1c48f64663c01d0783eba3c96ef00"
+    stacks = ["*"]
+    uri = "https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-unknown-linux-musl.tar.gz"
+    version = "0.87.0"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:8b101f60fcd7a3792e5788f92477f9e5d77ab7aa57f30ab25e244fbf7bac6aa7"
+    cpe = "cpe:2.3:a:pixi:pixi:0.87.0:*:*:*:*:python:*:*"
+    id = "pixi"
+    licenses = ["BSD-3-Clause"]
+    name = "pixi"
+    os = "linux"
+    purl = "pkg:generic/pixi@0.87.0?checksum=sha256:41ee30d0d68a62449ff8c9fd1ad5eb6416b1c48f64663c01d0783eba3c96ef00&download_url=https://github.com/prefix-dev/pixi/releases/download/v0.87.0/source.tar.gz"
+    source = "https://github.com/prefix-dev/pixi/releases/download/v0.87.0/source.tar.gz"
+    source-checksum = "sha256:41ee30d0d68a62449ff8c9fd1ad5eb6416b1c48f64663c01d0783eba3c96ef00"
+    stacks = ["*"]
+    uri = "https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-unknown-linux-musl.tar.gz"
+    version = "0.87.0"
 
   [[metadata.dependency-constraints]]
     constraint = "*"
