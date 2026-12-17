@@ -393,36 +393,6 @@ api = "0.8"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab"
-    cpe = "cpe:2.3:a:uv:uv:0.13.15:*:*:*:*:python:*:*"
-    id = "uv"
-    licenses = ["Apache-2.0", "MIT"]
-    name = "uv"
-    os = "linux"
-    purl = "pkg:generic/uv@0.13.15?checksum=sha256:0a23d19799d94bda6642731096db6561acc4cee9fc7342cd8934e3195875576c&download_url=https://github.com/astral-sh/uv/releases/download/0.13.15/source.tar.gz"
-    source = "https://github.com/astral-sh/uv/releases/download/0.13.15/source.tar.gz"
-    source-checksum = "sha256:0a23d19799d94bda6642731096db6561acc4cee9fc7342cd8934e3195875576c"
-    stacks = ["*"]
-    uri = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-gnu.tar.gz"
-    version = "0.13.15"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:9c7ffc5ef480251577f6388ef1c09b5d717a61df5b23bdbd03ebf63ee9102767"
-    cpe = "cpe:2.3:a:uv:uv:0.13.15:*:*:*:*:python:*:*"
-    id = "uv"
-    licenses = ["Apache-2.0", "MIT"]
-    name = "uv"
-    os = "linux"
-    purl = "pkg:generic/uv@0.13.15?checksum=sha256:0a23d19799d94bda6642731096db6561acc4cee9fc7342cd8934e3195875576c&download_url=https://github.com/astral-sh/uv/releases/download/0.13.15/source.tar.gz"
-    source = "https://github.com/astral-sh/uv/releases/download/0.13.15/source.tar.gz"
-    source-checksum = "sha256:0a23d19799d94bda6642731096db6561acc4cee9fc7342cd8934e3195875576c"
-    stacks = ["*"]
-    uri = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-gnu.tar.gz"
-    version = "0.13.15"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:26978cb79bfc8ce241cbe9d991003bd83a261c4e585d54c8a02901ee4783f806"
     cpe = "cpe:2.3:a:uv:uv:0.13.16:*:*:*:*:python:*:*"
     id = "uv"
@@ -450,6 +420,36 @@ api = "0.8"
     stacks = ["*"]
     uri = "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-unknown-linux-gnu.tar.gz"
     version = "0.13.16"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:aed32e5d7f83da8d91dc5cd266791282eb2c4d0393ae825d26786d1cf72ac55c"
+    cpe = "cpe:2.3:a:uv:uv:0.13.17:*:*:*:*:python:*:*"
+    id = "uv"
+    licenses = ["Apache-2.0", "MIT"]
+    name = "uv"
+    os = "linux"
+    purl = "pkg:generic/uv@0.13.17?checksum=sha256:b63ace01254ac5eab980f765991f6994b06b3a0842ec89d09b7bc465360584ae&download_url=https://github.com/astral-sh/uv/releases/download/0.13.17/source.tar.gz"
+    source = "https://github.com/astral-sh/uv/releases/download/0.13.17/source.tar.gz"
+    source-checksum = "sha256:b63ace01254ac5eab980f765991f6994b06b3a0842ec89d09b7bc465360584ae"
+    stacks = ["*"]
+    uri = "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-gnu.tar.gz"
+    version = "0.13.17"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:2eefc2d3869caf3d37b709ac7c06b5edf41fedae286a0c0d98f62ee20f8980b4"
+    cpe = "cpe:2.3:a:uv:uv:0.13.17:*:*:*:*:python:*:*"
+    id = "uv"
+    licenses = ["Apache-2.0", "MIT"]
+    name = "uv"
+    os = "linux"
+    purl = "pkg:generic/uv@0.13.17?checksum=sha256:b63ace01254ac5eab980f765991f6994b06b3a0842ec89d09b7bc465360584ae&download_url=https://github.com/astral-sh/uv/releases/download/0.13.17/source.tar.gz"
+    source = "https://github.com/astral-sh/uv/releases/download/0.13.17/source.tar.gz"
+    source-checksum = "sha256:b63ace01254ac5eab980f765991f6994b06b3a0842ec89d09b7bc465360584ae"
+    stacks = ["*"]
+    uri = "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-unknown-linux-gnu.tar.gz"
+    version = "0.13.17"
 
   [[metadata.dependencies]]
     arch = "amd64"
